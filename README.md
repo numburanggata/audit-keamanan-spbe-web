@@ -37,13 +37,7 @@ npx skills add numburanggata/audit-keamanan-spbe-web -a opencode -g
 ```
 
 ## Penggunaan
-Siapkan source code aplikasi pada direktori lokal agar AI Agent dapat mempelajari dan menganalisis perilaku aplikasi.
-
-Contoh struktur direktori:
-
-AuditAltoroJ/
-├── SourceCode_AltoroJ/
-└── .opencode/skills..
+Siapkan source code aplikasi pada direktori lokal yg sama dengan AI Agent, agar ia dapat mempelajari dan menganalisis source code aplikasi.
 
 Kemudian berikan instruksi kepada AI Agent:
 
