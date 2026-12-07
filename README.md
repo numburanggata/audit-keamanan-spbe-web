@@ -67,4 +67,4 @@ Dirancang untuk OpenCode dan dapat digunakan dengan model AI lokal maupun cloud,
 ## Disclaimer
 
 Skill ini merupakan alat bantu evaluasi keamanan untuk efisiensi waktu dan second opinion. Hasilnya tetap memerlukan validasi dan pertimbangan auditor. Gunakan hanya pada aplikasi dan lingkungan yang telah mendapatkan otorisasi pengujian.
->>>>>>> 905c30db758f50789576689e2ce94db3e03976e7
+
