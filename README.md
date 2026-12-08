@@ -4,7 +4,7 @@ Kumpulan *AI Agent Skills* untuk membantu mengevaluasi **efektivitas keamanan ap
 
 Fokusnya bukan sekadar memeriksa keberadaan kontrol keamanan, tetapi menguji apakah tujuan keamanan benar-benar tercapai pada aplikasi yang berjalan.
 
-<img width="1282" height="912" alt="image" src="https://github.com/user-attachments/assets/fc0b5ce3-b42c-49d4-9f35-862323fff4ac" />
+<img width="1302" height="776" alt="image" src="https://github.com/user-attachments/assets/42f5f877-b251-4ad6-94b6-4558bce298d3" />
 
 ## Cakupan
 
