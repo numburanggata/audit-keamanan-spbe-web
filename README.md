@@ -64,7 +64,7 @@ Selesaikan satu subklaster, buat laporan hasil pengujian, lalu berhenti dan tung
 
 ## Kompatibilitas
 
-Dirancang untuk OpenCode dan dapat digunakan dengan model AI lokal maupun cloud, termasuk model berbasis Qwen.
+Dirancang untuk OpenCode dan dapat digunakan dengan model AI lokal (Tested Qwen3.5) maupun cloud.
 
 ## Disclaimer
 
