@@ -2,7 +2,7 @@
 
 Kumpulan *AI Agent Skills* untuk membantu mengevaluasi **efektivitas keamanan aplikasi web** pada HPT Fungsionalitas dan Kinerja Keamanan berdasarkan 75 kriteria (K1–K75) pada Peraturan BSSN No. 4 tahun 2021 dan Keputusan Kepala BSSN No. 60 Tahun 2026.
 
-Fokusnya bukan sekadar memeriksa keberadaan kontrol keamanan, tetapi menguji apakah tujuan keamanan benar-benar tercapai pada aplikasi yang berjalan.
+Fokusnya memeriksa implementasi kontrol keamanan, dan menguji apakah tujuan keamanan benar-benar tercapai pada aplikasi yang berjalan.
 
 <img width="1302" height="776" alt="image" src="https://github.com/user-attachments/assets/42f5f877-b251-4ad6-94b6-4558bce298d3" />
 
