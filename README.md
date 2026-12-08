@@ -1,8 +1,10 @@
-# Audit Keamanan SPBE Web
+# Skills Audit Keamanan SPBE Aplikasi Berbasis Web HPT Fungsionalitas
 
-Kumpulan *AI Agent Skills* untuk membantu mengevaluasi **efektivitas keamanan aplikasi web** berdasarkan 75 kriteria (K1–K75).
+Kumpulan *AI Agent Skills* untuk membantu mengevaluasi **efektivitas keamanan aplikasi web** berdasarkan 75 kriteria (K1–K75). Berdasarkan Kriteria pada Peraturan BSSN No. 4 tahun 2021 dan Keputusan Kepala BSSN No. 60 Tahun 2026.
 
 Fokusnya bukan sekadar memeriksa keberadaan kontrol keamanan, tetapi menguji apakah tujuan keamanan benar-benar tercapai pada aplikasi yang berjalan.
+
+<img width="1282" height="912" alt="image" src="https://github.com/user-attachments/assets/fc0b5ce3-b42c-49d4-9f35-862323fff4ac" />
 
 ## Cakupan
 
